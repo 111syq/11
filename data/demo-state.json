@@ -1,0 +1,718 @@
+{
+  "users": [
+    {
+      "id": "u-group",
+      "name": "集团业务人员",
+      "role": "group",
+      "org": "上海国际集团"
+    },
+    {
+      "id": "u-holding",
+      "name": "金控业务人员",
+      "role": "holding",
+      "org": "金控公司"
+    },
+    {
+      "id": "u-inst",
+      "name": "机构填报人员",
+      "role": "institution",
+      "org": "国际AMC"
+    }
+  ],
+  "orgs": [
+    {
+      "id": "group",
+      "name": "上海国际集团",
+      "scope": "group"
+    },
+    {
+      "id": "holding",
+      "name": "金控公司 / 国资公司",
+      "scope": "holding"
+    },
+    {
+      "id": "amc",
+      "name": "国际AMC",
+      "scope": "institution"
+    },
+    {
+      "id": "pufa",
+      "name": "上海浦发银行",
+      "scope": "institution"
+    },
+    {
+      "id": "gtja",
+      "name": "国泰海通证券",
+      "scope": "institution"
+    },
+    {
+      "id": "nsh",
+      "name": "上海农商银行",
+      "scope": "institution"
+    }
+  ],
+  "operatingMetrics": [
+    {
+      "id": "OP-2025Q3-1",
+      "period": "2025Q3",
+      "org": "国际AMC",
+      "segment": "AMC",
+      "asset": 2358,
+      "liability": 1792,
+      "equity": 566,
+      "revenue": 85,
+      "profit": 20,
+      "cashFlow": 27,
+      "investmentReturn": 28,
+      "roe": 3.53,
+      "capitalAdequacy": 12.4,
+      "coreTierOne": 9.8,
+      "budgetRate": 82,
+      "riskScore": 86,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2025Q4-1",
+      "period": "2025Q4",
+      "org": "国际AMC",
+      "segment": "AMC",
+      "asset": 2479,
+      "liability": 1884,
+      "equity": 595,
+      "revenue": 94,
+      "profit": 24,
+      "cashFlow": 32,
+      "investmentReturn": 32,
+      "roe": 4.03,
+      "capitalAdequacy": 12.82,
+      "coreTierOne": 10.08,
+      "budgetRate": 84,
+      "riskScore": 83,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q1-1",
+      "period": "2026Q1",
+      "org": "国际AMC",
+      "segment": "AMC",
+      "asset": 2600,
+      "liability": 1976,
+      "equity": 624,
+      "revenue": 104,
+      "profit": 27,
+      "cashFlow": 36,
+      "investmentReturn": 36,
+      "roe": 4.33,
+      "capitalAdequacy": 13.24,
+      "coreTierOne": 10.36,
+      "budgetRate": 86,
+      "riskScore": 80,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q2-1",
+      "period": "2026Q2",
+      "org": "国际AMC",
+      "segment": "AMC",
+      "asset": 2720,
+      "liability": 2067,
+      "equity": 653,
+      "revenue": 114,
+      "profit": 31,
+      "cashFlow": 42,
+      "investmentReturn": 41,
+      "roe": 4.75,
+      "capitalAdequacy": 13.66,
+      "coreTierOne": 10.64,
+      "budgetRate": 88,
+      "riskScore": 77,
+      "status": "risk"
+    },
+    {
+      "id": "OP-2025Q3-2",
+      "period": "2025Q3",
+      "org": "上海浦发银行",
+      "segment": "银行",
+      "asset": 9205,
+      "liability": 7161,
+      "equity": 2044,
+      "revenue": 331,
+      "profit": 73,
+      "cashFlow": 93,
+      "investmentReturn": 118,
+      "roe": 3.57,
+      "capitalAdequacy": 12.12,
+      "coreTierOne": 9.62,
+      "budgetRate": 93,
+      "riskScore": 63,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2025Q4-2",
+      "period": "2025Q4",
+      "org": "上海浦发银行",
+      "segment": "银行",
+      "asset": 9670,
+      "liability": 7523,
+      "equity": 2147,
+      "revenue": 367,
+      "profit": 85,
+      "cashFlow": 108,
+      "investmentReturn": 133,
+      "roe": 3.96,
+      "capitalAdequacy": 12.54,
+      "coreTierOne": 9.9,
+      "budgetRate": 95,
+      "riskScore": 60,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q1-2",
+      "period": "2026Q1",
+      "org": "上海浦发银行",
+      "segment": "银行",
+      "asset": 10134,
+      "liability": 7884,
+      "equity": 2250,
+      "revenue": 405,
+      "profit": 98,
+      "cashFlow": 124,
+      "investmentReturn": 150,
+      "roe": 4.36,
+      "capitalAdequacy": 12.96,
+      "coreTierOne": 10.18,
+      "budgetRate": 97,
+      "riskScore": 57,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q2-2",
+      "period": "2026Q2",
+      "org": "上海浦发银行",
+      "segment": "银行",
+      "asset": 10599,
+      "liability": 8246,
+      "equity": 2353,
+      "revenue": 445,
+      "profit": 112,
+      "cashFlow": 142,
+      "investmentReturn": 167,
+      "roe": 4.76,
+      "capitalAdequacy": 13.38,
+      "coreTierOne": 10.46,
+      "budgetRate": 99,
+      "riskScore": 54,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2025Q3-3",
+      "period": "2025Q3",
+      "org": "国泰海通证券",
+      "segment": "证券",
+      "asset": 2043,
+      "liability": 1626,
+      "equity": 417,
+      "revenue": 74,
+      "profit": 15,
+      "cashFlow": 18,
+      "investmentReturn": 28,
+      "roe": 3.6,
+      "capitalAdequacy": 11.84,
+      "coreTierOne": 9.44,
+      "budgetRate": 86,
+      "riskScore": 76,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2025Q4-3",
+      "period": "2025Q4",
+      "org": "国泰海通证券",
+      "segment": "证券",
+      "asset": 2145,
+      "liability": 1707,
+      "equity": 438,
+      "revenue": 82,
+      "profit": 18,
+      "cashFlow": 21,
+      "investmentReturn": 31,
+      "roe": 4.11,
+      "capitalAdequacy": 12.26,
+      "coreTierOne": 9.72,
+      "budgetRate": 88,
+      "riskScore": 73,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q1-3",
+      "period": "2026Q1",
+      "org": "国泰海通证券",
+      "segment": "证券",
+      "asset": 2246,
+      "liability": 1788,
+      "equity": 458,
+      "revenue": 90,
+      "profit": 20,
+      "cashFlow": 24,
+      "investmentReturn": 35,
+      "roe": 4.37,
+      "capitalAdequacy": 12.68,
+      "coreTierOne": 10,
+      "budgetRate": 90,
+      "riskScore": 70,
+      "status": "budget-deviation"
+    },
+    {
+      "id": "OP-2026Q2-3",
+      "period": "2026Q2",
+      "org": "国泰海通证券",
+      "segment": "证券",
+      "asset": 2348,
+      "liability": 1869,
+      "equity": 479,
+      "revenue": 99,
+      "profit": 23,
+      "cashFlow": 27,
+      "investmentReturn": 39,
+      "roe": 4.8,
+      "capitalAdequacy": 13.1,
+      "coreTierOne": 10.28,
+      "budgetRate": 92,
+      "riskScore": 67,
+      "status": "warning"
+    },
+    {
+      "id": "OP-2025Q3-4",
+      "period": "2025Q3",
+      "org": "上海农商银行",
+      "segment": "银行",
+      "asset": 3563,
+      "liability": 2900,
+      "equity": 663,
+      "revenue": 128,
+      "profit": 24,
+      "cashFlow": 27,
+      "investmentReturn": 51,
+      "roe": 3.62,
+      "capitalAdequacy": 11.56,
+      "coreTierOne": 9.26,
+      "budgetRate": 94,
+      "riskScore": 61,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2025Q4-4",
+      "period": "2025Q4",
+      "org": "上海农商银行",
+      "segment": "银行",
+      "asset": 3738,
+      "liability": 3043,
+      "equity": 695,
+      "revenue": 142,
+      "profit": 28,
+      "cashFlow": 31,
+      "investmentReturn": 58,
+      "roe": 4.03,
+      "capitalAdequacy": 11.98,
+      "coreTierOne": 9.54,
+      "budgetRate": 96,
+      "riskScore": 58,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q1-4",
+      "period": "2026Q1",
+      "org": "上海农商银行",
+      "segment": "银行",
+      "asset": 3913,
+      "liability": 3185,
+      "equity": 728,
+      "revenue": 157,
+      "profit": 32,
+      "cashFlow": 36,
+      "investmentReturn": 64,
+      "roe": 4.4,
+      "capitalAdequacy": 12.4,
+      "coreTierOne": 9.82,
+      "budgetRate": 98,
+      "riskScore": 55,
+      "status": "normal"
+    },
+    {
+      "id": "OP-2026Q2-4",
+      "period": "2026Q2",
+      "org": "上海农商银行",
+      "segment": "银行",
+      "asset": 4088,
+      "liability": 3328,
+      "equity": 760,
+      "revenue": 172,
+      "profit": 37,
+      "cashFlow": 41,
+      "investmentReturn": 71,
+      "roe": 4.87,
+      "capitalAdequacy": 12.82,
+      "coreTierOne": 10.1,
+      "budgetRate": 100,
+      "riskScore": 52,
+      "status": "normal"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-2026-001",
+      "title": "2026Q2 风险限额指标报送",
+      "type": "risk",
+      "period": "2026Q2",
+      "org": "国际AMC",
+      "ownerRole": "institution",
+      "status": "issued",
+      "progress": 70,
+      "dueDate": "2026-07-08",
+      "timeline": [
+        {
+          "actor": "金控业务人员",
+          "title": "任务下发",
+          "note": "要求机构填报风险限额执行情况",
+          "at": "2026-07-03 09:30"
+        },
+        {
+          "actor": "国际AMC",
+          "title": "填报中",
+          "note": "已上传授信集中度与不良率说明",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    },
+    {
+      "id": "T-2026-002",
+      "title": "会计并表单体报表采集",
+      "type": "accounting",
+      "period": "2026Q2",
+      "org": "上海浦发银行",
+      "ownerRole": "institution",
+      "status": "submitted",
+      "progress": 86,
+      "dueDate": "2026-07-06",
+      "timeline": [
+        {
+          "actor": "上海浦发银行",
+          "title": "已提交",
+          "note": "资产负债表和抵消底稿已提交",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    },
+    {
+      "id": "T-2026-003",
+      "title": "资本充足率压力测算",
+      "type": "capital",
+      "period": "2026Q2",
+      "org": "国泰海通证券",
+      "ownerRole": "holding",
+      "status": "returned",
+      "progress": 45,
+      "dueDate": "2026-07-10",
+      "timeline": [
+        {
+          "actor": "金控业务人员",
+          "title": "退回补正",
+          "note": "资本口径与集团模板不一致",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    },
+    {
+      "id": "T-2026-004",
+      "title": "数据质量问题整改",
+      "type": "reporting",
+      "period": "2026Q2",
+      "org": "上海农商银行",
+      "ownerRole": "institution",
+      "status": "submitted",
+      "progress": 92,
+      "dueDate": "2026-07-09",
+      "timeline": [
+        {
+          "actor": "上海农商银行",
+          "title": "补正提交",
+          "note": "完成主数据异常修复",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "RC-2026-001",
+      "workflowInstanceId": "WF-RC-2026-001",
+      "indicator": "不良资产率",
+      "org": "国际AMC",
+      "reason": "存量风险资产处置后口径发生变化。",
+      "suggestedValue": "红灯阈值由 3.0% 调整为 3.5%",
+      "status": "submitted",
+      "currentNode": "金控协调复核",
+      "attachments": [
+        "不良资产处置明细.xlsx",
+        "监管口径说明.pdf"
+      ],
+      "timeline": [
+        {
+          "actor": "国际AMC",
+          "title": "提交重检申请",
+          "note": "说明偏差原因并上传附件",
+          "at": "2026-07-03 09:30"
+        },
+        {
+          "actor": "系统",
+          "title": "生成流程实例",
+          "note": "WF-RC-2026-001 已流转至金控",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W-2026-009",
+      "indicator": "单一客户授信集中度",
+      "org": "国际AMC",
+      "level": "red",
+      "status": "assigned",
+      "currentValue": 18.6,
+      "threshold": 15,
+      "progress": 35,
+      "timeline": [
+        {
+          "actor": "预警引擎",
+          "title": "监测发现越限",
+          "note": "指标进入红灯区间",
+          "at": "2026-07-03 09:30"
+        },
+        {
+          "actor": "金控业务人员",
+          "title": "下发处置要求",
+          "note": "要求机构反馈原因和整改计划",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    },
+    {
+      "id": "W-2026-012",
+      "indicator": "流动性缺口率",
+      "org": "上海浦发银行",
+      "level": "yellow",
+      "status": "tracking",
+      "currentValue": 9.4,
+      "threshold": 8,
+      "progress": 76,
+      "timeline": [
+        {
+          "actor": "预警引擎",
+          "title": "生成黄灯预警",
+          "note": "连续两期接近阈值",
+          "at": "2026-07-03 09:30"
+        },
+        {
+          "actor": "上海浦发银行",
+          "title": "提交整改计划",
+          "note": "压降短久期错配资产",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    },
+    {
+      "id": "W-2026-018",
+      "indicator": "资本充足率",
+      "org": "国泰海通证券",
+      "level": "orange",
+      "status": "plan_submitted",
+      "currentValue": 10.8,
+      "threshold": 11.5,
+      "progress": 52,
+      "timeline": [
+        {
+          "actor": "预警引擎",
+          "title": "生成资本预警",
+          "note": "资本缓冲接近下限",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    }
+  ],
+  "validationIssues": [
+    {
+      "id": "V-001",
+      "org": "国际AMC",
+      "issue": "风险暴露金额与明细合计不一致",
+      "severity": "高",
+      "status": "待补正"
+    },
+    {
+      "id": "V-002",
+      "org": "上海浦发银行",
+      "issue": "会计科目映射缺少集团标准科目",
+      "severity": "中",
+      "status": "已退回"
+    },
+    {
+      "id": "V-003",
+      "org": "国泰海通证券",
+      "issue": "资本缓冲指标缺少审计口径说明",
+      "severity": "中",
+      "status": "已修复"
+    },
+    {
+      "id": "V-004",
+      "org": "上海农商银行",
+      "issue": "主数据法人层级缺少控制关系",
+      "severity": "低",
+      "status": "已关闭"
+    }
+  ],
+  "reports": [
+    {
+      "id": "R-001",
+      "title": "2026Q2 风险并表运行报告",
+      "type": "risk",
+      "status": "reviewing",
+      "progress": 82,
+      "updatedAt": "2026-07-03"
+    },
+    {
+      "id": "R-002",
+      "title": "2026Q2 资本并表分析报告",
+      "type": "capital",
+      "status": "generated",
+      "progress": 68,
+      "updatedAt": "2026-07-02"
+    },
+    {
+      "id": "R-003",
+      "title": "2026Q2 会计合并报表底稿",
+      "type": "accounting",
+      "status": "draft",
+      "progress": 56,
+      "updatedAt": "2026-07-02"
+    }
+  ],
+  "accountingBatches": [
+    {
+      "id": "AC-2026-Q2",
+      "period": "2026Q2",
+      "status": "elimination",
+      "progress": 62,
+      "assets": [
+        {
+          "item": "货币资金",
+          "group": 1924,
+          "pufa": 118727,
+          "guotai": 580479,
+          "total": 701130
+        },
+        {
+          "item": "发放贷款和垫款",
+          "group": 0,
+          "pufa": 5696879,
+          "guotai": 254487,
+          "total": 5952199
+        },
+        {
+          "item": "金融投资",
+          "group": 232332,
+          "pufa": 3009052,
+          "guotai": 930128,
+          "total": 6948867
+        },
+        {
+          "item": "固定资产",
+          "group": 3,
+          "pufa": 69088,
+          "guotai": 18854,
+          "total": 115757
+        }
+      ],
+      "eliminations": [
+        {
+          "item": "集团内部债权债务抵消",
+          "debit": 112885,
+          "credit": 112885,
+          "status": "已匹配"
+        },
+        {
+          "item": "内部交易收益抵消",
+          "debit": 64311,
+          "credit": 69363,
+          "status": "差异待确认"
+        }
+      ],
+      "adjustments": [
+        {
+          "item": "公允价值调整",
+          "amount": 40216,
+          "reason": "交易性金融资产估值更新"
+        },
+        {
+          "item": "坏账准备调整",
+          "amount": -13880,
+          "reason": "合并口径重分类"
+        }
+      ],
+      "timeline": [
+        {
+          "actor": "金控业务人员",
+          "title": "采集任务下发",
+          "note": "2026Q2 单体报表采集启动",
+          "at": "2026-07-03 09:30"
+        },
+        {
+          "actor": "系统",
+          "title": "抵消匹配",
+          "note": "识别 2 条内部交易差异",
+          "at": "2026-07-03 09:30"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "M-001",
+      "role": "group",
+      "title": "待审阅重检申请",
+      "body": "国际AMC 不良资产率重检申请等待集团审阅",
+      "recordType": "recheck",
+      "recordId": "RC-2026-001",
+      "read": false,
+      "createdAt": "2026-07-03 09:30"
+    },
+    {
+      "id": "M-002",
+      "role": "holding",
+      "title": "待协调预警事项",
+      "body": "国际AMC 单一客户授信集中度红灯预警待协调",
+      "recordType": "warning",
+      "recordId": "W-2026-009",
+      "read": false,
+      "createdAt": "2026-07-03 09:30"
+    },
+    {
+      "id": "M-003",
+      "role": "institution",
+      "title": "任务即将到期",
+      "body": "风险限额指标报送任务将在 5 天后到期",
+      "recordType": "task",
+      "recordId": "T-2026-001",
+      "read": false,
+      "createdAt": "2026-07-03 09:30"
+    }
+  ],
+  "audit": [
+    {
+      "id": "A-001",
+      "at": "2026-07-03 09:30",
+      "actor": "系统",
+      "action": "初始化演示数据",
+      "recordId": "SYS",
+      "detail": "创建七驾驶舱聚合所需的跨角色共享数据"
+    }
+  ]
+}
